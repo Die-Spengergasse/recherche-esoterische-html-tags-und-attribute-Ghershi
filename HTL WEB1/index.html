@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Cozy</title>
+  <link rel="icon" href="Logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Café Cozy – Speisekarte, Öffnungszeiten, Kontakt.">
+</head>
+<body>
+  <header>
+    <h1>Café Cozy ☕️</h1>
+    <p>Dein gemütliches Café 🧸</p>
+  </header>
+
+  <nav aria-label="Hauptnavigation">
+    <ul>
+      <li><a href="#speisekarte">Speisekarte</a></li>
+      <li><a href="#oeffnungszeiten">Öffnungszeiten</a></li>
+      <li><a href="#team">Unser Team</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+   
+    <section id="aktuelles" aria-labelledby="akt-h">
+      <h2 id="akt-h">Aktuelles</h2>
+      <div class="grid-2">
+        <article class="card">
+          <h3>Tagesempfehlung</h3>
+          <p>Hausgemachter HimbeerPie mit Vanillesahne.</p>
+        </article>
+        <article class="card">
+          <h3>Bohnen der Woche</h3>
+          <p>Single Origin aus Äthiopien florale Noten, hell geröstet.</p>
+        </article>
+      </div>
+    </section>
+
+ 
+    <section id="speisekarte" aria-labelledby="sp-h">
+      <h2 id="sp-h">Nom-Nom Karte 😋</h2>
+      <div class="menu-grid">
+        <div class="menu-item">
+          <img src="./Cappucino.jpeg" alt="Cappuccino">
+          <div><strong>Cappuccino</strong><br>€3,20</div>
+        </div>
+        <div class="menu-item">
+          <img src="./Espresso.avif" alt="Espresso">
+          <div><strong>Espresso</strong><br>€2,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./Himbeerpie.jpg" alt="Himbeer-Pie">
+          <div><strong>Hausgemachter Himbeer-Pie</strong><br>€4,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./sandwich.jpg" alt="Sandwich">
+          <div><strong>Veganes Nugget Sandwich</strong><br>€5,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./hot schoko.jpg" alt="Schokotraum">
+          <div><strong>Schokoloco</strong><br>€4,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./matcha.jpg" alt="Matcha Latte">
+          <div><strong>Matcha Latte</strong><br>€3,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./cupcake.jpeg" alt="Cupcakes">
+          <div><strong>Cupcakes</strong><br>€4,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./Milkshake.jpeg" alt="Milchshake">
+          <div><strong>Milchshake</strong><br>€4,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./smoothie.jpg" alt="Smoothie">
+          <div><strong>Frischer Smoothie (nach Wahl)</strong><br>€4,80</div>
+        </div>
+        <div class="menu-item">
+          <img src="./Avocado.jpeg" alt="Smoothie">
+          <div><strong>IT'S Avocado Baby</strong><br>€4,80</div>
+        </div>
+      </div>
+    </section>
+    
+    
+
+    <section id="oeffnungszeiten" aria-labelledby="oeff-h">
+      <h2 id="oeff-h">Öffnungszeiten 🕰️</h2>
+      <p>Montag – Freitag: 08:00 – 18:00 Uhr</p>
+      <p>Samstag: 09:00 – 16:00 Uhr</p>
+      <p>Sonntag: geschlossen 💤</p>
+      <section id="team">
+        <h2>Unser Team</h2>
+        <article>
+          <h3>Barista Milo</h3>
+          <p>Zaubert den besten Milchschaum der Stadt.</p>
+          <img src="./milo.jpeg" alt="Milo, unsere Barista">
+        </article>
+        <article>
+          <h3>Koch Caillou</h3>
+          <p>Backt täglich frische Kuchen und Snacks.</p>
+          <img src="./Caillou.jpeg" alt="Caillou, unser Küchenchef">
+        </article>
+      </section>
+
+      <aside aria-label="Zitat des Tages" class="quote">
+        <blockquote>„Ein guter Tag beginnt mit einem guten Kaffee.“</blockquote>
+      </aside>
+    </section>
+
+   
+    <section id="kontakt" aria-labelledby="k-h">
+      <h2 id="k-h">Kontaktformular</h2>
+      <form action="#" method="post" class="form">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text" required>
+
+        <label for="email">E-Mail:</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="nachricht">Nachricht:</label>
+        <textarea id="nachricht" name="nachricht" rows="4" required></textarea>
+
+        <button type="submit">Absenden</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Café Cozy</p>
+   <a href="#">Nach Oben</a></p>
+  </footer>
+</body>
+</html>
